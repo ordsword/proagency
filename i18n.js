@@ -72,6 +72,8 @@ Object.assign(translations.ru, {
   pathServices: 'МАРКЕТИНГОВЫЕ<br>УСЛУГИ', pathServicesCopy: 'Продуманное направление маркетинга для развития вашего бренда.',
   statement: 'У ВАШЕЙ ИДЕИ<br>ЕСТЬ ПОТЕНЦИАЛ.', statementCopy: 'Сделайте следующий шаг вместе с PRO AGENCY.', discoverCourse: 'Подробнее о курсе'
 });
+Object.assign(translations.lv, { reviewsTitle: 'ATSAUKSMES', reviewsPending: 'Atsauksmes tiks pievienotas vēlāk.' });
+Object.assign(translations.ru, { reviewsTitle: 'ОТЗЫВЫ', reviewsPending: 'Отзывы появятся позже.' });
 const source = new Map();
 const htmlKeys = new Set(['homeIntroTitle', 'courseTitle', 'forTitle', 'programTitle', 'formatTitle', 'servicesTitle', 'servicesHeading', 'pathsTitle', 'pathCourse', 'pathServices', 'statement']);
 const nodes = document.querySelectorAll('[data-i18n], [data-i18n-html]');
@@ -86,6 +88,7 @@ function setLanguage(language) {
     lv: { home: 'Anna ar gaiši zilu plānotāju', course: 'Annas portrets sarkanā un melnā žaketē', services: 'Darba vieta ar portatīvo datoru' },
     ru: { home: 'Анна с голубым ежедневником', course: 'Портрет Анны в красно-чёрном пиджаке', services: 'Рабочее место с ноутбуком' }
   };
+  document.querySelectorAll('.expertise-photo img').forEach((img) => { img.alt = lang === 'lv' ? 'Annas portrets sarkanā un melnā žaketē' : 'Портрет Анны в красно-чёрном пиджаке'; });
   document.querySelectorAll('.hero-image img').forEach((img) => {
     const type = img.closest('.home-image') ? 'home' : img.closest('.course-image') ? 'course' : 'services';
     img.alt = imageDescriptions[lang][type];
@@ -115,7 +118,7 @@ setLanguage(savedLanguage || 'lv');
 // Animate individual content, rather than holding an entire long section back.
 const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
 if ('IntersectionObserver' in window && !motionPreference.matches) {
-  const targets = document.querySelectorAll('.intro h2, .intro p, .section h2, .section-heading > p, .split .large-copy, .check-list > div, .path-card, .service-grid article, .accordion details, .format-card > div, .statement h2, .statement p, .statement .button');
+  const targets = document.querySelectorAll('.intro h2, .intro p, .section h2, .section-heading > p, .split .large-copy, .check-list > div, .path-card, .service-grid article, .accordion details, .format-card > div, .statement h2, .statement p, .statement .button, .expertise-text h2, .expertise-text p, .expertise-lines, .reviews-section h2, .review-note');
   const observer = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
       if (entry.isIntersecting) {
