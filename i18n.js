@@ -85,10 +85,9 @@ function setLanguage(language) {
   document.querySelectorAll('.brand').forEach((link) => link.setAttribute('aria-label', lang === 'lv' ? 'SIA PRO AGENCY — sākums' : 'SIA PRO AGENCY — главная'));
   document.querySelector('.header-right')?.setAttribute('aria-label', lang === 'lv' ? 'Navigācija un valoda' : 'Навигация и язык');
   const imageDescriptions = {
-    lv: { home: 'Anna ar gaiši zilu plānotāju', course: 'Annas portrets sarkanā un melnā žaketē', services: 'Darba vieta ar portatīvo datoru' },
-    ru: { home: 'Анна с голубым ежедневником', course: 'Портрет Анны в красно-чёрном пиджаке', services: 'Рабочее место с ноутбуком' }
+    lv: { course: 'Anna sarkanā žaketē pie atvērta klēpjdatora', home: 'Annas portrets sarkanā un melnā žaketē', services: 'Darba vieta ar portatīvo datoru' },
+    ru: { course: 'Анна в красном жакете за открытым ноутбуком', home: 'Портрет Анны в красно-чёрном пиджаке', services: 'Рабочее место с ноутбуком' }
   };
-  document.querySelectorAll('.expertise-photo img').forEach((img) => { img.alt = lang === 'lv' ? 'Annas portrets sarkanā un melnā žaketē' : 'Портрет Анны в красно-чёрном пиджаке'; });
   document.querySelectorAll('.hero-image img').forEach((img) => {
     const type = img.closest('.home-image') ? 'home' : img.closest('.course-image') ? 'course' : 'services';
     img.alt = imageDescriptions[lang][type];
@@ -118,7 +117,7 @@ setLanguage(savedLanguage || 'lv');
 // Animate individual content, rather than holding an entire long section back.
 const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
 if ('IntersectionObserver' in window && !motionPreference.matches) {
-  const targets = document.querySelectorAll('.intro h2, .intro p, .section h2, .section-heading > p, .split .large-copy, .check-list > div, .path-card, .service-grid article, .accordion details, .format-card > div, .statement h2, .statement p, .statement .button, .expertise-text h2, .expertise-text p, .expertise-lines, .reviews-section h2, .review-note');
+  const targets = document.querySelectorAll('.intro h2, .intro p, .section h2, .section-heading > p, .split .large-copy, .check-list > div, .path-card, .service-grid article, .accordion details, .format-card > div, .statement h2, .statement p, .statement .button, .expertise-layout h2, .expertise-text p, .expertise-lines, .reviews-section h2, .review-note');
   const observer = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
       if (entry.isIntersecting) {
@@ -129,7 +128,7 @@ if ('IntersectionObserver' in window && !motionPreference.matches) {
   }, { threshold: 0.08, rootMargin: '0px 0px -35px 0px' });
   targets.forEach((el) => {
     const siblings = Array.from(el.parentElement.children).filter((child) => child.matches('.path-card, .service-grid article, .check-list > div, details, .format-card > div'));
-    if (siblings.length > 1) el.style.setProperty('--reveal-delay', `${Math.min(siblings.indexOf(el) % 3, 2) * 110}ms`);
+    if (siblings.length > 1) el.style.setProperty('--reveal-delay', `${Math.min(siblings.indexOf(el) % 3, 2) * 65}ms`);
     el.classList.add('reveal-item');
     observer.observe(el);
   });
