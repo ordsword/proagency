@@ -184,3 +184,14 @@ h1,h2,h3,.module-num{font-family:var(--font-heading);letter-spacing:0}.hero h1{f
 .program .detail-content ul { padding-inline-start: 1.35em; }
 .program .detail-content li + li { margin-top: .4em; }
 .program .detail-content p:last-child { margin-bottom: 0; }
+.language-notice {
+  width: min(32rem, calc(100% - 40px));
+  padding: clamp(24px, 5vw, 48px);
+  border: 0;
+  background: var(--graphite);
+  color: var(--white);
+  text-align: center;
+}
+.language-notice::backdrop { background: var(--graphite); }
+.language-notice h2 { font-size: clamp(32px, 6vw, 52px); margin-bottom: 28px; }
+.language-notice button { cursor: pointer; }

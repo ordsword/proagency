@@ -79,6 +79,18 @@ const htmlKeys = new Set(['homeIntroTitle', 'courseTitle', 'forTitle', 'programT
 const nodes = document.querySelectorAll('[data-i18n], [data-i18n-html]');
 nodes.forEach((node) => source.set(node, node.innerHTML));
 
+const languageNotice = document.createElement('dialog');
+languageNotice.className = 'language-notice';
+languageNotice.lang = 'ru';
+languageNotice.setAttribute('aria-labelledby', 'language-notice-title');
+languageNotice.innerHTML = '<h2 id="language-notice-title">Русская версия ещё в разработке</h2><button type="button" class="button light">Вернуться на латышский язык</button>';
+document.body.append(languageNotice);
+languageNotice.querySelector('button').addEventListener('click', () => languageNotice.close());
+languageNotice.addEventListener('close', () => {
+  setLanguage('lv');
+  document.querySelector('[data-lang="lv"]').focus();
+});
+
 function setLanguage(language) {
   const lang = language === 'ru' ? 'ru' : 'lv';
   document.documentElement.lang = lang;
@@ -105,6 +117,7 @@ function setLanguage(language) {
     button.classList.toggle('is-active', active);
   });
   try { localStorage.setItem('pro-agency-language', lang); } catch { /* Storage is optional. */ }
+  if (lang === 'ru' && !languageNotice.open) languageNotice.showModal();
 }
 
 document.querySelectorAll('[data-lang]').forEach((button) => {
