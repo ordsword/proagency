@@ -170,3 +170,4 @@ h1,h2,h3,.module-num{font-family:var(--font-heading);letter-spacing:0}.hero h1{f
 @media (prefers-reduced-motion: reduce) {
   .button:hover { transform: none; }
 }
+.course-dates { display: flex; flex-wrap: wrap; gap: 6px 24px; margin-bottom: 20px; color: var(--light); font-size: 16px; }
