@@ -23,7 +23,7 @@ const translations = { ru: {
   module5: 'Бонусы', moduleDesc5: 'Информация о бонусах появится позже.',
   formatLabel: 'СЛЕДУЮЩИЙ ШАГ', formatTitle: 'ГОТОВЫ<br>К РОСТУ?',
   formatCopy: 'Информация о формате курса и записи будет опубликована в ближайшее время.',
-  formatType: 'Формат', formatOnline: 'Онлайн', formatStart: 'Начало обучения', startDate: '18 января', durationLabel: 'Длительность', durationValue: '8 недель',
+  formatType: 'Формат', formatOnline: 'Онлайн', formatStart: 'Старт', startDate: '18 января', durationLabel: 'Длительность', durationValue: '8 недель',
   formatPrice: 'Стоимость участия', soon2: 'Уточняется', registration: 'Запись скоро откроется',
   servicesTitle: 'МАРКЕТИНГОВЫЕ<br><span class="muted">УСЛУГИ.</span>',
   servicesLead: 'Продуманное направление для ваших идей и роста бренда.', servicesAction: 'Узнать направления',

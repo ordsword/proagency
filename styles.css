@@ -170,4 +170,12 @@ h1,h2,h3,.module-num{font-family:var(--font-heading);letter-spacing:0}.hero h1{f
 @media (prefers-reduced-motion: reduce) {
   .button:hover { transform: none; }
 }
-.course-dates { display: flex; flex-wrap: wrap; gap: 6px 24px; margin-bottom: 20px; color: var(--light); font-size: 16px; }
+.course-dates { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+.course-dates > span {
+  padding: 9px clamp(10px, 1.4vw, 20px);
+  border-radius: var(--radius-button);
+  background: #292d32;
+  color: var(--white);
+  font-size: clamp(12px, 1.1vw, 16px);
+  line-height: 1.4;
+}
