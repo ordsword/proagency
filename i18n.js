@@ -1,7 +1,7 @@
 // Latvian is the source language; missing Russian translations fall back to it.
 const translations = { ru: {
   navCourse: 'Курс', navServices: 'Услуги', homeEyebrow: 'МАРКЕТИНГ С НАПРАВЛЕНИЕМ',
-  homeTitle: 'ЕСТЬ СИЛА.', homeLead: 'От первой идеи до уверенного роста. Найдите свой следующий шаг вместе с PRO AGENCY.',
+  homeTitle: 'ЕСТЬ СИЛА', homeLead: 'От первой идеи до уверенного роста. Найдите свой следующий шаг вместе с PRO AGENCY.',
   courseLink: 'Онлайн-курс', servicesLink: 'Маркетинговые услуги', homeBottom: 'СЛЕДУЮЩИЙ ШАГ ВАШЕЙ ИДЕИ',
   homeIntroTitle: 'СОЗДАВАЙТЕ. РАЗВИВАЙТЕ.<br>РОСТ НАЧИНАЕТСЯ ЗДЕСЬ.',
   homeIntro: 'Знания и маркетинг, которые помогают идеям стать продуманным растущим проектом.',
@@ -66,7 +66,7 @@ Object.assign(translations.lv, {
   statement: 'TAVAI IDEJAI<br>IR POTENCIĀLS.', statementCopy: 'Sper nākamo soli kopā ar PRO AGENCY.', discoverCourse: 'Iepazīt kursu'
 });
 Object.assign(translations.ru, {
-  homeFirst: 'В ИДЕЯХ', homeTitle: 'ЕСТЬ СИЛА.', ticker: 'ИДЕЯ ✦ СТРАТЕГИЯ ✦ РАЗВИТИЕ ✦ РОСТ ✦ ',
+  homeFirst: 'В ИДЕЯХ', homeTitle: 'ЕСТЬ СИЛА', ticker: 'ИДЕЯ ✦ СТРАТЕГИЯ ✦ РАЗВИТИЕ ✦ РОСТ ✦ ',
   pathsTitle: 'ДВА ПУТИ.<br>ОДНА ЦЕЛЬ — РОСТ.', pathCourse: 'BRAND<br>BOOST',
   pathCourseCopy: 'Онлайн-курс для тех, кто хочет превратить идею в проект и развивать его по понятному плану.',
   pathServices: 'МАРКЕТИНГОВЫЕ<br>УСЛУГИ', pathServicesCopy: 'Продуманное направление маркетинга для развития вашего бренда.',
