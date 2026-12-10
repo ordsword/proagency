@@ -179,3 +179,8 @@ h1,h2,h3,.module-num{font-family:var(--font-heading);letter-spacing:0}.hero h1{f
   font-size: clamp(12px, 1.1vw, 16px);
   line-height: 1.4;
 }
+.program .accordion summary { grid-template-columns: minmax(0, 1fr) auto; }
+.program .detail-content { padding-left: 0; max-width: 76ch; color: var(--light); }
+.program .detail-content ul { padding-inline-start: 1.35em; }
+.program .detail-content li + li { margin-top: .4em; }
+.program .detail-content p:last-child { margin-bottom: 0; }
