@@ -33,8 +33,8 @@ const translations = { ru: {
   servicePlaceholder1: 'Информация появится позже.', servicePlaceholder2: 'Информация появится позже.',
   servicePlaceholder3: 'Информация появится позже.', returnHome: '← На главную'
 }, lv: {
-  navCourse: 'Kurss', navServices: 'Pakalpojumi', homeEyebrow: 'MĀRKETINGS AR VIRZIENU', homeTitle: 'IR SPĒKS.',
-  homeLead: 'No pirmās idejas līdz pārliecinošai izaugsmei. Atrodi savu nākamo soli kopā ar PRO AGENCY.',
+  navCourse: 'Kurss', navServices: 'Pakalpojumi', homeEyebrow: 'MĀRKETINGS AR VIRZIENU', homeTitle: 'IR SPĒKS',
+  homeLead: 'No idejas līdz pārliecinošai izaugsmei kopā ar PRO AGENCY.<br>Attīsti savu zīmolu ar skaidru mārketinga stratēģiju.',
   courseLink: 'Tiešsaistes kurss', servicesLink: 'Mārketinga pakalpojumi', homeBottom: 'TAVAS IDEJAS NĀKAMAIS SOLIS',
   homeIntroTitle: 'IZVEIDO. ATTĪSTI.<br>IZAUGSME SĀKAS ŠEIT.', homeIntro: 'Zināšanas un mārketings, kas palīdz idejām kļūt par pārdomātu, augošu projektu.',
   footer: 'Idejas. Virziens. Izaugsme.', back: '← Atpakaļ uz sākumu',
