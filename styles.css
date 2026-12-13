@@ -201,3 +201,25 @@ h1,h2,h3,.module-num{font-family:var(--font-heading);letter-spacing:0}.hero h1{f
 .footer.home-footer { display: flex; justify-content: center; text-align: center; }
 
 .footer.footer-without-logo { display: flex; flex-wrap: wrap; justify-content: space-between; }
+
+.module-arrow {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #dce0e5;
+  color: #14181d;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+details[open] .module-arrow { transform: rotate(180deg); }
+
+@media (max-width: 800px) {
+  .hero-image.course-image:after {
+    background: linear-gradient(90deg, #14181d, transparent 12%, transparent 88%, #14181d),
+      linear-gradient(0deg, #14181d, transparent 42%),
+      linear-gradient(180deg, #14181d, transparent 12%);
+  }
+}
