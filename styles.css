@@ -195,3 +195,7 @@ h1,h2,h3,.module-num{font-family:var(--font-heading);letter-spacing:0}.hero h1{f
 .language-notice::backdrop { background: var(--graphite); }
 .language-notice h2 { font-size: clamp(32px, 6vw, 52px); margin-bottom: 28px; }
 .language-notice button { cursor: pointer; }
+
+.home-header { justify-content: flex-end; height: auto; min-height: 48px; }
+
+.footer.home-footer { display: flex; justify-content: center; text-align: center; }
