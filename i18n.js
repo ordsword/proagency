@@ -97,7 +97,7 @@ function setLanguage(language) {
   document.querySelectorAll('.brand').forEach((link) => link.setAttribute('aria-label', lang === 'lv' ? 'SIA PRO AGENCY — sākums' : 'SIA PRO AGENCY — главная'));
   document.querySelector('.header-right')?.setAttribute('aria-label', lang === 'lv' ? 'Navigācija un valoda' : 'Навигация и язык');
   const imageDescriptions = {
-    lv: { course: 'Annas portrets sarkanā un melnā žaketē', home: 'Annas portrets sarkanā un melnā žaketē', services: 'Darba vieta ar portatīvo datoru' },
+    lv: { course: 'Anna sarkanā žaketē pie atvērta klēpjdatora', home: 'Annas portrets sarkanā un melnā žaketē', services: 'Darba vieta ar portatīvo datoru' },
     ru: { course: 'Анна в красном жакете за открытым ноутбуком', home: 'Портрет Анны в красно-чёрном пиджаке', services: 'Рабочее место с ноутбуком' }
   };
   document.querySelectorAll('.hero-image img').forEach((img) => {

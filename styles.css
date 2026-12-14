@@ -223,3 +223,20 @@ details[open] .module-arrow { transform: rotate(180deg); }
       linear-gradient(180deg, #14181d, transparent 12%);
   }
 }
+
+.program summary > [data-i18n] {
+  justify-self: start;
+  padding: .45em .7em;
+  border-radius: 4px;
+  background: #bd0926;
+  color: #fff;
+  overflow-wrap: anywhere;
+}
+
+.program .detail-content > strong {
+  display: inline-block;
+  padding: .15em .55em;
+  border-radius: 4px;
+  background: #dce0e5;
+  color: #14181d;
+}
